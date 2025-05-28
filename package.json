@@ -1,0 +1,17 @@
+{
+   "devDependencies": {},
+   "packageManager": "yarn@1.22.22",
+   "name": "backend",
+   "version": "1.0.0",
+   "main": "server.js",
+   "license": "MIT",
+   "dependencies": {
+      "dotenv": "^16.5.0",
+      "ejs": "^3.1.10",
+      "express": "^5.1.0",
+      "lodash": "^4.17.21",
+      "mongodb": "^6.16.0",
+      "mongoose": "^8.14.1",
+      "morgan": "^1.10.0"
+   }
+}
